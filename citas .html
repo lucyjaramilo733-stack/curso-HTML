@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agenda tu cita</title>
+    <link rel="stylesheet" href="styles/citas.css" />
+</head>
+
+<body>
+    <div class="container-citas">
+        <h1>Agenda tu cita</h1>
+        <p>Selecciona la fecha y hora que prefieras. ¡Te esperamos!</p>
+
+        <form action="#" method="post" class="formulario-cita">
+            <label for="nombre">Nombre completo:</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Ingresa tu nombre" required />
+
+            <label for="email">Correo electrónico:</label>
+            <input type="email" id="email" name="email" placeholder="Ingresa tu correo electrónico" required />
+
+            <label for="fecha">Selecciona una fecha:</label>
+            <input type="date" id="fecha" name="fecha" required />
+
+            <label for="hora">Selecciona una hora:</label>
+            <input type="time" id="hora" name="hora" required />
+
+            <label for="servicio">Servicio:</label>
+            <select id="servicio" name="servicio" required>
+                <option value="">--Selecciona un servicio--</option>
+                <option value="maquillaje">Maquillaje</option>
+                <option value="peinado">Peinado</option>
+                <option value="manicura">Manicura</option>
+                <option value="tintes">Tintes</option>
+                <option value="pedicura">Pedicura</option>
+                <option value="ondas permanentes">Ondas permanentes</option>
+                <option value="keratinas">Keratinas</option>
+                <option value="cepillado">Cepillado</option>
+                <option value="limpieza facial">Limpieza facial</option>
+                <option value="cortes">Cortes</option>
+                <option value="depilacion">Depilación</option>
+                <option value="tratamiento capilar">Tratamiento capilar</option>
+            </select>
+
+            <button type="submit" class="boton">Confirmar cita</button>
+        </form>
+
+        <a href="https://wa.me/573145814384" target="_blank">📞 Contáctanos por WhatsApp</a>
+        <p><a href="index.html">← Volver al inicio</a></p>
+    </div>
+</body>
+
+</html>
